@@ -1,0 +1,68 @@
+{
+  "permissions": {
+    "search": "allow",
+    "urlReader": "allow",
+    "calculator": "allow",
+    "tasks": "ask",
+    "calendar": "ask",
+    "notes": "ask",
+    "messages": "off"
+  },
+  "tasks": [
+    {
+      "id": "task_mx4pa3jp_bs1e5",
+      "title": "Haftalik rejalarni ko‘rib chiqish",
+      "priority": "high",
+      "dueDate": "2026-12-01",
+      "completed": false,
+      "createdAt": "2026-12-01T12:55:53.461Z"
+    },
+    {
+      "id": "task_mx4pa3jp_vn0nz",
+      "title": "Yangi loyiha g‘oyalarini qayd etish",
+      "priority": "medium",
+      "dueDate": "2026-12-02",
+      "completed": false,
+      "createdAt": "2026-12-01T12:55:53.461Z"
+    }
+  ],
+  "events": [
+    {
+      "id": "evt_mx4pa3jp_emrac",
+      "title": "Jamoa bilan qisqa rejalashtirish",
+      "date": "2026-12-02",
+      "time": "10:30",
+      "location": "Onlayn uchrashuv",
+      "notes": "Asosiy vazifalar taqsimoti",
+      "createdAt": "2026-12-01T12:55:53.461Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": "note_mx4pa3jp_kfsuy",
+      "title": "Shaxsiy yordamchi qoidalari",
+      "content": "Suhbatdosh faqat men ruxsat bergan dasturlardan foydalanadi. Tasdiq rejimida har bir amaldan oldin mendan ruxsat so‘raydi.",
+      "updatedAt": "2026-12-01T12:55:53.461Z"
+    }
+  ],
+  "drafts": [],
+  "activityLog": [],
+  "pendingActions": {},
+  "activeSessionId": "chat_mx4pa3jp_i3xj3",
+  "sessions": [
+    {
+      "id": "chat_mx4pa3jp_i3xj3",
+      "title": "Asosiy suhbat",
+      "updatedAt": "2026-12-01T12:55:53.461Z",
+      "geminiHistory": [],
+      "messages": [
+        {
+          "id": "msg_mx4pa3jp_qs4y5",
+          "role": "assistant",
+          "createdAt": "2026-12-01T12:55:53.461Z",
+          "text": "Assalomu alaykum! Men sizning shaxsiy yordamchingizman. Menga xohlagan mavzuda savol berishingiz yoki kundalik ishlaringiz bo‘yicha buyruq berishingiz mumkin.\n\nChap tomonda yoki «Ruxsatlar» bo‘limida qaysi dasturlardan qanday foydalanishim mumkinligini o‘zingiz boshqarasiz: ruxsat bermagan dasturingizga men kira olmayman, «So‘rab bajarish» rejimida esa har bir amalni bajarishdan oldin sizdan tasdiq olaman."
+        }
+      ]
+    }
+  ]
+}

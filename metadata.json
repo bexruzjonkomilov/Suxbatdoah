@@ -1,0 +1,6 @@
+{
+  "name": "Suhbatdosh — Shaxsiy Yordamchi",
+  "description": "Odam tilida muloqot qiluvchi, keng bilimga ega va siz ruxsat bergan dasturlarni buyrug'ingizga binoan boshqaruvchi shaxsiy AI yordamchi.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
